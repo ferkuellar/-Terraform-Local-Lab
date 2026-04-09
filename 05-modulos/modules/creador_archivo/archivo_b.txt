@@ -1,0 +1,1 @@
+Segundo archivo generado reutilizando el mismo modulo.

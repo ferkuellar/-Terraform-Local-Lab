@@ -1,0 +1,1 @@
+contenido_archivo = "Estoy aprendiendo variables en Terraform sin usar ninguna nube"

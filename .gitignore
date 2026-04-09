@@ -1,0 +1,27 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform lock file
+# En proyectos reales normalmente sí conviene versionarlo.
+# Aquí lo dejamos incluido, así que NO lo ignores.
+
+# Variables sensibles
+*.auto.tfvars
+secret*.tfvars
+private*.tfvars
+
+# Windows / editor
+.vscode/
+.idea/
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db

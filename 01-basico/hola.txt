@@ -1,0 +1,1 @@
+Hola fernando, esta es tu primera practica local con Terraform

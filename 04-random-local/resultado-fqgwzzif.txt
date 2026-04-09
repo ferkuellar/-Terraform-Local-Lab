@@ -1,0 +1,3 @@
+ID generado: fqgwzzif
+Ruta del modulo: .
+Practica local de Terraform con provider random local.
